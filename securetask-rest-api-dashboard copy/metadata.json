@@ -1,0 +1,6 @@
+{
+  "name": "SecureTask REST API Dashboard",
+  "description": "A robust, production-ready REST API and administration dashboard featuring JWT authentication, Role-Based Access Control (RBAC), full Task CRUD, and a modern dark aesthetic built with React, Tailwind, and Express.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
